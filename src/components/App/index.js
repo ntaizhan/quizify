@@ -22,7 +22,7 @@ const App = () => {
   const [feedback, setFeedback] = useState("");
 
   const startQuiz = (data, countdownTime, material, questionType) => {
-    setLoa  ding(true);
+    setLoading(true);
     setLoadingMessage({
       title: "Loading your quiz...",
       message: "It won't be long!",
